@@ -1,0 +1,109 @@
+{
+  "papers": [
+    {
+      "id": 1,
+      "title": "None",
+      "authors": [],
+      "url": "",
+      "abstract": "No abstract provided.",
+      "year": 2025,
+      "tags": [],
+      "added_at": "2025-04-18T19:11:58.097049",
+      "notes": []
+    },
+    {
+      "id": 2,
+      "title": "None",
+      "authors": [],
+      "url": "",
+      "abstract": "No abstract provided.",
+      "year": 2025,
+      "tags": [
+        "machine learning"
+      ],
+      "added_at": "2025-04-18T19:12:49.920952",
+      "notes": []
+    },
+    {
+      "id": 3,
+      "title": "A proposed \"osi based\" network troubles identification model",
+      "authors": [
+        "Murat Kayri",
+        "\u0130smail Kayri"
+      ],
+      "url": "http://arxiv.org/abs/1009.6045v1",
+      "abstract": "The OSI model, developed by ISO in 1984, attempts to summarize complicated\nnetwork cases on layers. Moreover, network troubles are expressed by taking the\nmodel into account. However, there has been no standardization for network\ntroubles up to now. Network troubles have only been expressed by the name of\nthe related layer. In this paper, it is pointed out that possible troubles on\nthe related layer vary and possible troubles on each layer are categorized for\nfunctional network administration and they are standardized in an eligible way.\nThe proposed model for network trouble shooting was developed considering the\nOSI model.",
+      "year": 2010,
+      "tags": [
+        "cs.NI"
+      ],
+      "added_at": "2025-04-18T19:27:57.000649",
+      "notes": []
+    },
+    {
+      "id": 4,
+      "title": "Impact of Electron-Electron Cusp on Configuration Interaction Energies",
+      "authors": [
+        "David Prendergast",
+        "M. Nolan",
+        "Claudia Filippi",
+        "Stephen Fahy",
+        "J. C. Greer"
+      ],
+      "url": "http://arxiv.org/abs/cond-mat/0102536v1",
+      "abstract": "The effect of the electron-electron cusp on the convergence of configuration\ninteraction (CI) wave functions is examined. By analogy with the\npseudopotential approach for electron-ion interactions, an effective\nelectron-electron interaction is developed which closely reproduces the\nscattering of the Coulomb interaction but is smooth and finite at zero\nelectron-electron separation. The exact many-electron wave function for this\nsmooth effective interaction has no cusp at zero electron-electron separation.\nWe perform CI and quantum Monte Carlo calculations for He and Be atoms, both\nwith the Coulomb electron-electron interaction and with the smooth effective\nelectron-electron interaction. We find that convergence of the CI expansion of\nthe wave function for the smooth electron-electron interaction is not\nsignificantly improved compared with that for the divergent Coulomb interaction\nfor energy differences on the order of 1 mHartree. This shows that, contrary to\npopular belief, description of the electron-electron cusp is not a limiting\nfactor, to within chemical accuracy, for CI calculations.",
+      "year": 2001,
+      "tags": [
+        "cond-mat.str-el"
+      ],
+      "added_at": "2025-04-18T19:33:36.947135",
+      "notes": [
+        1
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Research Paper",
+      "authors": [
+        "Unknown Author"
+      ],
+      "url": "",
+      "abstract": "No abstract provided.",
+      "year": 2025,
+      "tags": [
+        "research"
+      ],
+      "added_at": "2025-04-18T19:35:55.905257",
+      "notes": []
+    },
+    {
+      "id": 6,
+      "title": "Neural Networks Research",
+      "authors": [],
+      "url": "",
+      "abstract": "No abstract provided.",
+      "year": 2024,
+      "tags": [
+        "graph neural networks"
+      ],
+      "added_at": "2025-08-19T16:10:35.458527",
+      "notes": []
+    }
+  ],
+  "notes": [
+    {
+      "id": 1,
+      "paper_id": 4,
+      "content": "Best paper so far.",
+      "tags": [],
+      "created_at": "2025-04-18T19:33:55.520810"
+    }
+  ],
+  "topics": [
+    "machine learning",
+    "cs.NI",
+    "cond-mat.str-el",
+    "research",
+    "graph neural networks"
+  ]
+}
